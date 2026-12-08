@@ -3,7 +3,7 @@
   'use strict';
   const G = root.Game, { h, toast, page, hud } = G;
   const REPO = 'https://github.com/nguyenducdungvn/the_invisible_flaw';
-  const ACC = { name: 'NGUYEN DUC DUNG', no: '3210256468', bank: 'Ngân hàng TMCP Đầu tư và Phát triển Việt Nam (BIDV)' };
+  const ACC = { name: 'NGUYEN DUC DUNG', no: '0983041223', bank: 'Ngân hàng TMCP Sài Gòn – Hà Nội (SHB)' };
   const SITE = 'https://hvflaw.hlvsuckhoe.com/';
   const shareURL = () => SITE;
   async function copy(text, what) {
@@ -25,7 +25,7 @@
           h('p', null, 'Mã nguồn: ', h('a', { href: REPO, target: '_blank', rel: 'noopener' }, 'github.com/nguyenducdungvn/the_invisible_flaw'))),
         h('div', { class: 'card', style: 'text-align:center' }, h('h2', null, 'Thấy hay? Mời tác giả một ly cà phê'),
           h('p', { class: 'dim' }, 'Game miễn phí. Nếu bạn thấy hữu ích, một ly cà phê sẽ tiếp thêm động lực làm thêm màn chơi mới. Hoàn toàn tự nguyện.'),
-          h('img', { class: 'qr', src: 'assets/qr-bidv.jpg', alt: `Mã VietQR BIDV: ${ACC.name}, số tài khoản ${ACC.no}` }),
+          h('img', { class: 'qr', src: 'assets/qr-shb.jpg', alt: `Mã VietQR SHB: ${ACC.name}, số tài khoản ${ACC.no}` }),
           h('div', { style: 'margin-top:8px' }, h('b', null, ACC.name), h('div', { class: 'mono big', style: 'font-size:1.4rem' }, ACC.no), h('div', { class: 'dim' }, ACC.bank)),
           h('div', { class: 'row', style: 'justify-content:center;margin-top:8px' }, h('button', { class: 'btn sm', onclick: () => copy(ACC.no, 'số tài khoản') }, 'Sao chép số tài khoản')),
           h('p', { class: 'dim', style: 'font-size:.85rem' }, 'Mở ứng dụng ngân hàng, chọn quét mã QR. Gợi ý nội dung chuyển khoản: “Cafe Invisible Flaw”.'))),
